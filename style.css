@@ -1,0 +1,38 @@
+body{
+    font-family: 'Courier New', Courier, monospace;
+    background-image:linear-gradient(to right, rgb(63, 61, 61), purple);
+    margin: 20px;
+    padding: 20px;
+    color: aquamarine;
+}
+
+h1{
+    text-align: center;
+}
+
+#pergunta1{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    max-width: 300px;
+}
+
+button{
+    height: 50px;
+    border-radius: 8px;
+    font-weight: bold;
+
+}
+#pergunta2{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    max-width: 300px;
+}
+
+#pergunta3{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    max-width: 300px;
+}
